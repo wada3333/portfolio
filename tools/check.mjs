@@ -695,9 +695,9 @@ try {
     if (/<form[\s>]/i.test(src)) found.push('<form>');
     if (/[\w.+-]+@[\w-]+\.[\w.-]+/.test(src.replace(/@font-face|@media|@keyframes|@supports/g, ''))) found.push('メールアドレスらしい文字列');
     const links = JSON.parse(await evaluate(`JSON.stringify([...document.querySelectorAll('a[href]')].map(a => a.getAttribute('href')))`));
-    const external = links.filter((h) => /^https?:/.test(h)).filter((h) => !/^https:\/\/(www\.lancers\.jp|crowdworks\.jp|wada3333\.github\.io|github\.com\/wada3333)/.test(h));
+    const external = links.filter((h) => /^https?:/.test(h)).filter((h) => !/^https:\/\/(www\.lancers\.jp|crowdworks\.jp|wada3333\.github\.io|youtu\.be\/|github\.com\/wada3333)/.test(h));
     record(found.length === 0 && external.length === 0, 'LC・CW の外で直接やり取りする導線（フォーム・メール・電話・外部の連絡先）が無い',
-      found.length || external.length ? `検出: ${[...found, ...external].join(', ')}` : `リンク ${links.length} 本はすべて ランサーズ / クラウドワークス / 自作ページ / GitHub`);
+      found.length || external.length ? `検出: ${[...found, ...external].join(', ')}` : `リンク ${links.length} 本はすべて ランサーズ / クラウドワークス / 自作ページ / GitHub / 紹介動画（youtu.be）`);
 
     const yen = JSON.parse(await evaluate(`(() => {
       const bad = [];
