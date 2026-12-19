@@ -322,6 +322,9 @@ html.js .panel-title{position:absolute!important;width:1px;height:1px;margin:-1p
 .mech{display:grid;gap:2.25rem}
 .mech h4{font-size:var(--fs-h3);line-height:1.5}
 .mech p{max-width:var(--measure);margin-top:.4rem;font-size:var(--fs-small);line-height:1.85}
+.mech dl{max-width:calc(var(--measure) + 6.5em);margin-top:.6rem;display:grid;grid-template-columns:3em minmax(0,1fr);gap:.1rem .75rem;font-size:var(--fs-small);line-height:1.85}
+.mech dt{color:var(--mute)}
+.mech dd{margin:0}
 .flow{display:flex;flex-wrap:wrap;align-items:stretch;margin-top:.9rem}
 .flow li{position:relative;padding:.5rem .8rem;border:1px solid color-mix(in srgb,var(--line) 45%,var(--paper));font-size:var(--fs-small);line-height:1.6}
 .flow li+li{margin-left:34px}
@@ -820,6 +823,16 @@ html.js .panel-title{position:absolute!important;width:1px;height:1px;margin:-1p
           <p>届いた問い合わせの内容をAIで分類し、担当のSlackへ知らせる</p>
           <ol class="flow"><li>問い合わせが届く</li><li>AIで分類</li><li>担当のSlackへ通知</li></ol>
           <p class="flow-note">n8n × Dify × Slack</p>
+        </article>
+        <article>
+          <h4>顧客名簿の名寄せ（重複チェック）を、外部のAIに送らず手元のPCで判定</h4>
+          <p>答えが決まる組はプログラムで決め、判断が要る組だけ手元のAI 2つ（Gemma 4・gpt-oss）に判定させる。答えが分かれた組と材料が足りない組は、まとめずに人の確認に回す</p>
+          <dl>
+            <dt>結果</dt><dd>ダミー名簿249行・候補109組での計測。別人をまとめた件数0／自動で決めた91組の正解率96.7%／人の確認に回した組18組（約17%）</dd>
+            <dt>環境</dt><dd>2011年発売のCPU・グラボなしの古いPCで、ネットを切った状態でも完走</dd>
+          </dl>
+          <p class="flow-note">自主検証です。名簿はすべて架空のダミーデータです</p>
+          <p class="case__link"><a href="https://youtu.be/bLQtqxBCtis" target="_blank" rel="noopener">紹介動画を見る（約3分）</a></p>
         </article>
       </div>
     </div>
