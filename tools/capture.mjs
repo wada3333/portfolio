@@ -23,7 +23,7 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const DEMOS = [
   ['demo-crosstech.webp', 'https://wada3333.github.io/crosstech-lp/', 1440, 900, 0.82],
   ['demo-studio-core.webp', 'https://wada3333.github.io/studio-core-lp/', 1440, 900, 0.82],
-  ['demo-bloom.webp', 'https://wada3333.github.io/bloom-salon-lp/', 1440, 900, 0.82]
+  ['demo-lune.webp', 'https://wada3333.github.io/lune-salon-lp/', 1440, 900, 0.82]
 ];
 
 /** ランサーズのパッケージの表紙。元は 1672x940 前後の PNG（1.3MB）なので幅800のWebPに縮める */

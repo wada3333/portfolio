@@ -341,7 +341,7 @@ CW は総合評価をそのまま載せる。件数を伏せて「5.0」だけ�
 |---|---|---|---|
 | 株式会社クロステック・アーキテクツ（架空） | 中小企業向けの業務自動化コンサルを想定した BtoB サイト | 導入効果を試算するスライダー／GASと連携したフォーム／ダークモード | https://wada3333.github.io/crosstech-lp/ |
 | STUDIO CORE（架空のパーソナルジム） | 申し込みまでの流れを重視した BtoC 向けLP | 予約フォームの空き枠表示／表示速度／計測イベントの設計 | https://wada3333.github.io/studio-core-lp/ |
-| BLOOM（架空の美容室） | 予約までを4ステップにまとめた店舗LP | 4ステップ予約／Before・After スライダー | https://wada3333.github.io/bloom-salon-lp/ |
+| LUNE（架空の美容サロン） | 予約までを4ステップにまとめた予約画面の見本です | 選んだ内容で料金と時間が変わる4ステップ予約／Before・After スライダー | https://wada3333.github.io/lune-salon-lp/ |
 
 BLOOM のスクリーンショットはまだ無い。実装時に `tools/capture.mjs` の撮影対象へ追加して撮る（3サイトとも公開中を確認済み）。
 
