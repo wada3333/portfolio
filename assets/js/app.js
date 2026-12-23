@@ -67,7 +67,7 @@ function initTabs() {
       t.setAttribute('aria-selected', String(on));
       t.tabIndex = on ? 0 : -1;
       const panel = document.getElementById(t.getAttribute('aria-controls'));
-      // 仕組みは初期状態で開いている（is-closed で閉じる）、フォーム・予約画面の見本は初期状態で閉じている（is-open で開く）
+      // 仕組みは初期状態で開いている（is-closed で閉じる）、Webサイト・予約画面の見本は初期状態で閉じている（is-open で開く）
       if (panel.id === 'panel-mech') panel.classList.toggle('is-closed', !on);
       else panel.classList.toggle('is-open', on);
     }

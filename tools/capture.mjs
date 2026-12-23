@@ -21,7 +21,7 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 /** [出力名, URL, 幅, 高さ, WebP品質] */
 const DEMOS = [
-  ['demo-crosstech.webp', 'https://wada3333.github.io/crosstech-lp/', 1440, 900, 0.82],
+  ['demo-nagino.webp', 'https://wada3333.github.io/nagino-densetsu/', 1440, 900, 0.82],
   ['demo-studio-core.webp', 'https://wada3333.github.io/studio-core-lp/', 1440, 900, 0.82],
   ['demo-lune.webp', 'https://wada3333.github.io/lune-salon-lp/', 1440, 900, 0.82]
 ];

@@ -298,7 +298,7 @@ html.js .gas-ng.on{display:table-row}
 .gas-done{margin-top:.7rem;font-size:var(--fs-small);line-height:1.7;font-weight:700}
 html.js .gas-done [data-done]{display:none}
 html.js .gas-done [data-done].on{display:inline}
-/* タブ: JS が動くとき、開いているパネルだけ出す（仕組みは初期状態で開く、フォーム・予約画面の見本は初期状態で閉じる）*/
+/* タブ: JS が動くとき、開いているパネルだけ出す（仕組みは初期状態で開く、Webサイト・予約画面の見本は初期状態で閉じる）*/
 html.js #panel-lp:not(.is-open){display:none}
 html.js #panel-mech.is-closed{display:none}
 
@@ -307,6 +307,7 @@ html.js #panel-mech.is-closed{display:none}
 .tabs [role="tab"]{min-height:44px;padding:.4rem 1.3rem;border:0;border-bottom:3px solid transparent;background:transparent;color:var(--ink);font-weight:400;cursor:pointer;margin-bottom:-1px}
 .tabs [role="tab"][aria-selected="true"]{font-weight:700;border-bottom-color:var(--terminal)}
 .tabs [role="tab"]:active{background:var(--paper-deep)}
+@media (max-width:430px){.tabs [role="tab"]{padding-inline:.5rem}}
 html.js .panel-title{position:absolute!important;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .panel-title{font-size:var(--fs-h3);line-height:1.5;margin-top:2rem}
 [role="tabpanel"]{margin-top:1.5rem}
@@ -798,11 +799,11 @@ html.js .panel-title{position:absolute!important;width:1px;height:1px;margin:-1p
   <!-- 4 自主制作 -->
   <section class="sec" id="makes">
     <h2>自主制作</h2>
-    <p class="sec-lead">架空の会社やお店、社内の仕組みを想定して作ったものです。実際の案件ではありません。フォームや予約画面の見本も置いています。</p>
+    <p class="sec-lead">架空の会社やお店、社内の仕組みを想定して作ったものです。実際の案件ではありません。Webサイトや予約画面の見本も置いています。</p>
 
     <div class="tabs js-only" role="tablist" aria-label="自主制作の種類">
       <button type="button" role="tab" id="tab-mech" aria-controls="panel-mech" aria-selected="true">仕組み</button>
-      <button type="button" role="tab" id="tab-lp" aria-controls="panel-lp" aria-selected="false" tabindex="-1">フォーム・予約画面の見本</button>
+      <button type="button" role="tab" id="tab-lp" aria-controls="panel-lp" aria-selected="false" tabindex="-1">Webサイト・予約画面の見本</button>
     </div>
 
     <div role="tabpanel" id="panel-mech" aria-labelledby="tab-mech">
@@ -838,24 +839,15 @@ html.js .panel-title{position:absolute!important;width:1px;height:1px;margin:-1p
     </div>
 
     <div role="tabpanel" id="panel-lp" aria-labelledby="tab-lp">
-      <h3 class="panel-title">フォーム・予約画面の見本</h3>
+      <h3 class="panel-title">Webサイト・予約画面の見本</h3>
       <div class="sites">
         <article class="site">
-          <img src="assets/images/demo-crosstech.webp" width="1440" height="900" loading="lazy" decoding="async" alt="CROSSTECH ARCHITECTS のトップページ。暗い執務室の写真の上に「バックオフィスを、次世代のエンジンへ。」という見出しと、無料シミュレーション・相談のボタンが置かれている。">
+          <img src="assets/images/demo-nagino.webp" width="1440" height="900" loading="lazy" decoding="async" alt="凪野電設（架空の電気・通信設備工事会社）のトップページ。配線盤に向かう作業員の写真の横に「天井の裏まで、きれいな仕事。」という見出しと、工事の相談のボタンが置かれている。">
           <div>
-            <h4>株式会社クロステック・アーキテクツ<span class="nw">（架空）</span></h4>
-            <p>GASと連携した問い合わせフォームの見本です。中小企業向けの業務自動化コンサルを想定しています</p>
-            <dl><dt>見どころ</dt><dd>GASと連携したフォーム／導入効果を試算するスライダー／ダークモード</dd></dl>
-            <p><a href="https://wada3333.github.io/crosstech-lp/" target="_blank" rel="noopener noreferrer">https://wada3333.github.io/crosstech-lp/</a></p>
-          </div>
-        </article>
-        <article class="site">
-          <img src="assets/images/demo-studio-core.webp" width="1440" height="900" loading="lazy" decoding="async" alt="STUDIO CORE のトップページ。明るい個室スタジオの写真の上に「続かなかった人が、続けている。」という見出しと、無料カウンセリングを予約するボタンが置かれている。">
-          <div>
-            <h4>STUDIO CORE<span class="nw">（架空のパーソナルジム）</span></h4>
-            <p>無料カウンセリングの予約画面の見本です。申し込みまでの流れを重視して作りました</p>
-            <dl><dt>見どころ</dt><dd>予約フォームの空き枠表示／表示速度／計測イベントの設計</dd></dl>
-            <p><a href="https://wada3333.github.io/studio-core-lp/" target="_blank" rel="noopener noreferrer">https://wada3333.github.io/studio-core-lp/</a></p>
+            <h4>凪野電設<span class="nw">（架空の設備工事会社）</span></h4>
+            <p>事業内容・施工実績・会社概要・お問い合わせまでそろえた、企業サイトの見本です。WordPressで作り、書き出したページを公開しています</p>
+            <dl><dt>見どころ</dt><dd>工事の種類と建物の用途で絞り込める施工実績／管理画面から足せる実績とお知らせ</dd></dl>
+            <p><a href="https://wada3333.github.io/nagino-densetsu/" target="_blank" rel="noopener noreferrer">https://wada3333.github.io/nagino-densetsu/</a></p>
           </div>
         </article>
         <article class="site">
@@ -865,6 +857,15 @@ html.js .panel-title{position:absolute!important;width:1px;height:1px;margin:-1p
             <p>予約までを4ステップにまとめた予約画面の見本です</p>
             <dl><dt>見どころ</dt><dd>選んだ内容で料金と時間が変わる4ステップ予約／Before・After スライダー</dd></dl>
             <p><a href="https://wada3333.github.io/lune-salon-lp/" target="_blank" rel="noopener noreferrer">https://wada3333.github.io/lune-salon-lp/</a></p>
+          </div>
+        </article>
+        <article class="site">
+          <img src="assets/images/demo-studio-core.webp" width="1440" height="900" loading="lazy" decoding="async" alt="STUDIO CORE のトップページ。トレーナーと一緒にトレーニングをする女性の写真の横に「続かなかった人が、続けている。」という見出しと、無料カウンセリングを予約するボタンが置かれている。">
+          <div>
+            <h4>STUDIO CORE<span class="nw">（架空のパーソナルジム）</span></h4>
+            <p>無料カウンセリングの予約画面の見本です。申し込みまでの流れを重視して作りました</p>
+            <dl><dt>見どころ</dt><dd>予約フォームの空き枠表示／表示速度／計測イベントの設計</dd></dl>
+            <p><a href="https://wada3333.github.io/studio-core-lp/" target="_blank" rel="noopener noreferrer">https://wada3333.github.io/studio-core-lp/</a></p>
           </div>
         </article>
       </div>
